@@ -160,3 +160,7 @@ footer.site .kfoot{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;f
 main .wkpic svg{overflow:hidden}
 @media(max-width:640px){.svs{overflow-x:auto;-webkit-overflow-scrolling:touch}.svs>svg{width:540px!important;max-width:none!important}}
 @media(max-width:640px){header.site .mnav{flex-wrap:wrap!important;overflow:visible!important}}
+
+@media(min-width:641px){header.site .mnav{overflow:visible!important;flex-wrap:nowrap}}
+@media(min-width:1001px) and (max-width:1180px){header.site .mnav>a{padding:9px 10px!important;font-size:15px!important}header.site .sbox{flex:0 1 250px!important}}
+@media(min-width:521px){.fcs{display:flex!important;flex-wrap:wrap}.fcs>.fc{flex:1 1 210px;min-width:0}.fcs>.fc.w2{flex:2 1 470px}}
