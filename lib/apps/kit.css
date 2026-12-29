@@ -1,0 +1,35 @@
+.kapp{background:var(--soft,#fbeff1);border:2px solid var(--line,#e7b9bf);border-radius:16px;padding:14px;margin:14px 0;color:var(--fg,#1b2733)}
+.kapp *{box-sizing:border-box}
+.kapp h4{margin:0 0 6px;font-size:18px;color:var(--ttl,#a30620)}
+.kapp .bt-miss{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.kapp .bt-pill{font:inherit;font-weight:800;font-size:15px;border:2px solid var(--line,#e7b9bf);background:var(--card,#fff);color:var(--fg,#1b2733);border-radius:999px;padding:6px 14px;cursor:pointer}
+.kapp .bt-pill[aria-pressed=true]{background:var(--hdr,#d9092c);border-color:var(--hdr,#d9092c);color:#fff}
+.kapp .bt-pill.done::after{content:" \2713"}
+.kapp .bt-task{background:var(--card,#fff);border:2px solid var(--line,#e7b9bf);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-size:17px;line-height:1.5}
+.kapp .bt-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:1180px){.kapp .bt-grid{grid-template-columns:1fr}}
+.kapp svg{width:100%;height:auto;display:block;background:var(--card,#fff);border:2px solid var(--line,#e7b9bf);border-radius:12px;touch-action:none;user-select:none}
+.kapp .bt-side{display:flex;flex-direction:column;gap:8px}
+.kapp .bt-box{background:var(--card,#fff);border:2px solid var(--line,#e7b9bf);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.55}
+.kapp .bt-ok{background:var(--okbg,#e6f4ec);border-color:var(--okfg,#1f6b46);color:var(--okfg,#1f6b46);font-weight:700}
+.kapp .bt-warn{background:var(--badbg,#fdecea);border-color:var(--badbd,#e0a29d)}
+.kapp label{display:block;font-weight:800;margin:6px 0 2px}
+.kapp output{color:var(--lab,#a30620);font-weight:800}
+.kapp input[type=range]{width:100%;accent-color:var(--hdr,#d9092c);margin:2px 0 6px}
+.kapp select,.kapp input[type=number]{font:inherit;font-size:16px;padding:4px 8px;border-radius:8px;border:2px solid var(--line,#e7b9bf);background:var(--card,#fff);color:var(--fg,#1b2733)}
+.kapp table{border-collapse:collapse;width:100%;font-size:15px}
+.kapp th,.kapp td{border-bottom:1px solid var(--line,#e7b9bf);padding:4px 6px;text-align:left}
+.kapp .tw{overflow-x:auto}
+.kapp .bt-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kapp .bt-small{background:transparent;border:2px solid var(--line,#e7b9bf);color:var(--fg,#1b2733);font:inherit;font-weight:700;font-size:14px;border-radius:9px;padding:3px 10px;cursor:pointer}
+.kapp .bt-note{font-size:15px;color:var(--muted,#5b6b7c);margin:8px 0 0}
+.kapp .zb{font:inherit;font-weight:800;font-size:16px;border:0;border-radius:11px;padding:9px 16px;cursor:pointer;background:var(--hdr,#d9092c);color:#fff}
+.kapp .zb.alt{background:transparent;color:var(--fg,#1b2733);border:2px solid var(--line,#e7b9bf)}
+.kapp .sl{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;margin:4px 0}
+.kapp .sl b{min-width:2.2em}
+.kapp .bt-eq{font-size:18px;font-weight:700;color:var(--ttl,#123C63)}
+#lab details.more>summary{cursor:pointer;font-weight:700;padding:8px 0;color:var(--ttl,#123C63)}#lab details.more{margin-top:12px;border-top:1px solid var(--line,#d6dee8)}
+#lab .lgd{display:none}
+.kapp .bt-grid>div:first-child{overflow-x:auto;min-width:0}.kapp svg{min-width:460px}
+.kapp .bt-grid>div:first-child svg+svg{margin-top:10px}
+.kapp svg#ssc{min-width:0;width:100%}
